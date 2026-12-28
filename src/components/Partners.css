@@ -30,9 +30,9 @@
   display: flex;
   width: max-content;
   /* GPU-kiihdytys ja sulavuus */
-  animation: spin 30s linear infinite;
+  animation: spin 40s linear infinite;
   will-change: transform;
-  transform: translateZ(0); 
+  transform: translateZ(0);
   backface-visibility: hidden;
 }
 
@@ -58,7 +58,8 @@
 }
 
 .partner-card img {
-  pointer-events: none; /* Estää vahinkovedon kuvasta */
+  pointer-events: none;
+  /* Estää vahinkovedon kuvasta */
   object-fit: contain;
 }
 
@@ -66,6 +67,7 @@
   from {
     transform: translateX(0);
   }
+
   to {
     /* Siirretään tasan puolet duplikoidun listan pituudesta */
     transform: translateX(-50%);
@@ -78,7 +80,7 @@
     font-size: 24px;
     margin-left: 15px;
   }
-  
+
   .partner-card {
     padding: 20px 15px;
     min-width: 140px;
@@ -88,7 +90,7 @@
     height: 30px !important;
   }
 
-  .partners{
+  .partners {
     padding-top: 5svh;
     padding-bottom: 5svh;
   }
