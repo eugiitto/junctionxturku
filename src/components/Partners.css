@@ -30,7 +30,7 @@
   display: flex;
   width: max-content;
   /* GPU-kiihdytys ja sulavuus */
-  animation: spin 40s linear infinite;
+  animation: spin 50s linear infinite;
   will-change: transform;
   transform: translateZ(0);
   backface-visibility: hidden;
